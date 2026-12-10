@@ -1,4 +1,4 @@
-=# Binge List – Android Movie Discovery & Watchlist Application
+# Binge List – Android Movie Discovery & Watchlist Application
 
 **Discover Movies. Save Your Favourites. Build Your Watchlist.**
 
